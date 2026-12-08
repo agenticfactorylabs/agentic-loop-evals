@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/phrase-assessment.sh. Profile digest: f0b994f54abf. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/gate/merge-gate/phrase-assessment.sh. Profile digest: 26d74aa01b0f. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The sentences the prompt is given about this run: what the pull request is, what context
 # to read, what has already been checked, and the notes for a promotion, advice and review
