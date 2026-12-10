@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/belt/deploy-watch/deploy-watch.sh. Profile digest: 26d74aa01b0f. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/belt/deploy-watch/deploy-watch.sh. Profile digest: 26d74aa01b0f. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # The deploy watch (feature 008): is each environment's latest deployment healthy?
 #
