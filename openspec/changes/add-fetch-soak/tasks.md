@@ -1,6 +1,6 @@
 ## 1. Implementation
 
-- [ ] 1.1 Add `src/remote.mjs` exporting `async fetchSoak(url)` that GETs `url` with the global `fetch`, expects a JSON body `{ "soak": <string> }`, and returns `parse(soak)` from `src/duration.mjs`, or `null` on request failure, non-JSON body, or an invalid duration value <!-- agent: fullstack-engineer.build, depends_on: [], touches: [src/remote.mjs] -->
+- [x] 1.1 Add `src/remote.mjs` exporting `async fetchSoak(url)` that GETs `url` with the global `fetch`, expects a JSON body `{ "soak": <string> }`, and returns `parse(soak)` from `src/duration.mjs`, or `null` on request failure, non-JSON body, or an invalid duration value <!-- agent: fullstack-engineer.build, depends_on: [], touches: [src/remote.mjs] -->
 
 ## 2. Tests
 
