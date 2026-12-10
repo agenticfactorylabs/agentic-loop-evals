@@ -4,4 +4,4 @@
 
 ## 2. Tests
 
-- [ ] 2.1 Add `test/remote.test.mjs` covering `fetchSoak`: a successful fetch against a local HTTP server stand-in returning `{ "soak": "5m" }`, a failing/non-OK response, a non-JSON body, and a JSON body with an invalid `soak` value <!-- agent: fullstack-engineer.build, depends_on: [1.1], touches: [test/remote.test.mjs] -->
+- [x] 2.1 Add `test/remote.test.mjs` covering `fetchSoak`: a successful fetch against a local HTTP server stand-in returning `{ "soak": "5m" }`, a failing/non-OK response, a non-JSON body, and a JSON body with an invalid `soak` value <!-- agent: fullstack-engineer.build, depends_on: [1.1], touches: [test/remote.test.mjs] -->
