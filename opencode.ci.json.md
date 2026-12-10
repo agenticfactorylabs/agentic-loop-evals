@@ -1,4 +1,4 @@
-# Managed by @software-factory-dev/loop@0.5.1. Source: payload/templates/opencode/opencode.ci.json. Profile digest: 26d74aa01b0f. Update with `software-factory update --force --template opencode.ci.json`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/templates/opencode/opencode.ci.json. Profile digest: 26d74aa01b0f. Update with `software-factory update --force --template opencode.ci.json`; consumer edits may be overwritten.
 
 # Ownership: opencode.ci.json
 
@@ -21,11 +21,9 @@ this repository declares in its profile, and is rewritten by
   with attachment support. A second model is a profile change, not an edit here.
 - **Agent** `ci-workflow-agent` in `primary` mode, with the output discipline
   directive: no narration, no prose between tool calls, stop after the final
-  Safe Outputs command. Its prompt ends with the agent-level input the CLI
-  assembles: the toolchain guidance generated from the declared packs' values, the
-  documents to read before any non-trivial change (`constitution.entry` and
-  `constitution.docs`), and the profile's `constitution.rules.agent` under
-  `Repository rules:`.
+  Safe Outputs command. It reads `AGENTS.md` before any
+  non-trivial change, and carries the profile's `constitution.rules.agent` and the
+  declared packs' own rules under `# Repository rules`.
 - **Language servers** from the declared stack packs, and none from anywhere
   else. A repository that declares no pack with a language server gets no `lsp`
   block.
