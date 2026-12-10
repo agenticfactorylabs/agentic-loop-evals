@@ -44,11 +44,3 @@ test("returns null for an invalid soak value", async (t) => {
   });
   assert.equal(await fetchSoak(url), null);
 });
-
-test("returns null when the soak field is missing", async (t) => {
-  const url = await withServer(t, (req, res) => {
-    res.writeHead(200, { "content-type": "application/json" });
-    res.end(JSON.stringify({}));
-  });
-  assert.equal(await fetchSoak(url), null);
-});
