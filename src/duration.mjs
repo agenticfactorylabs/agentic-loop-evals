@@ -20,3 +20,16 @@ export function format(milliseconds) {
   }
   throw new Error(`not a whole number of seconds: ${milliseconds}`);
 }
+
+// Sums durations the way the loop sums soak time across stages: each value parsed on its own
+// terms, then formatted back down to the largest unit that fits the total.
+export function add(...values) {
+  if (values.length === 0) return null;
+  let total = 0;
+  for (const value of values) {
+    const milliseconds = parse(value);
+    if (milliseconds === null) return null;
+    total += milliseconds;
+  }
+  return format(total);
+}
