@@ -1,11 +1,11 @@
 ---
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/workflows/shared/loop-defaults.md. Profile digest: 26d74aa01b0f. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/workflows/shared/loop-defaults.md. Profile digest: 4d87c690be93. Update with `software-factory update --force`; consumer edits may be overwritten.
 description: Shared network and safe-output defaults for catalog agent workflows.
 
 network:
   allowed:
     - defaults
-    - api.anthropic.com
+    # The model's host is each worker's own (feature 015 US1): a route may run its own engine.
     # A stack's ecosystem (node, go, dotnet) comes from its pack's import, which merges here; a
     # Go repository no longer admits Node's or .NET's registries (001 FR-017, 007 FR-169).
     - github

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/router/choose-implement-lane/choose-implement-lane.sh. Profile digest: 26d74aa01b0f. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/router/choose-implement-lane/choose-implement-lane.sh. Profile digest: 4d87c690be93. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Choose the implement lane for an issue: the lane it already holds, else the least loaded one, a
 # lane's load being the runs that hold or wait on it; ties go to the first from `issue % LANES`
