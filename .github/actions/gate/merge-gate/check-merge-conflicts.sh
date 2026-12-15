@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/gate/merge-gate/check-merge-conflicts.sh. Profile digest: 4d87c690be93. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/gate/merge-gate/check-merge-conflicts.sh. Profile digest: 4392cd86a76e. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Does this pull request conflict with its base? (FR-108)
 #
