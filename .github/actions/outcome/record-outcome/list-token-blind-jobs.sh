@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Managed by @agenticfactorylabs/loop@0.5.1. Source: payload/actions/outcome/record-outcome/list-token-blind-jobs.sh. Profile digest: 4d87c690be93. Update with `software-factory update --force`; consumer edits may be overwritten.
+# Managed by @software-factory-dev/loop@0.5.1. Source: payload/actions/outcome/record-outcome/list-token-blind-jobs.sh. Profile digest: 4392cd86a76e. Update with `software-factory update --force`; consumer edits may be overwritten.
 #
 # Every job that mints an App token and records an outcome whose reason cannot say the token was
 # refused, one `<file>:<job>` per line (FR-058, T194).
