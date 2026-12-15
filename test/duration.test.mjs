@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 
-import { format, parse } from "../src/duration.mjs";
+import { format, parse, UNITS } from "../src/duration.mjs";
 
 test("parses each unit", () => {
   assert.equal(parse("30s"), 30_000);
@@ -32,4 +32,9 @@ test("prefers weeks over days when a value divides exactly", () => {
 
 test("round-trips everything it parses", () => {
   for (const value of ["45s", "5m", "90m", "2h", "3d", "2w"]) assert.equal(format(parse(value)), value);
+});
+
+test("exposes UNITS as a frozen table", () => {
+  assert.equal(Object.isFrozen(UNITS), true);
+  assert.equal(UNITS.h, 3_600_000);
 });
